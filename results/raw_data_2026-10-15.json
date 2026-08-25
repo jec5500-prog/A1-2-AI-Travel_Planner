@@ -1,0 +1,16 @@
+{
+    "date": "2026-10-15",
+    "llm_recommendation": {
+        "recommended_city": "경주",
+        "weather": "선선하고 쾌청한 전형적인 가을 날씨로, 야외 관광과 산책을 즐기기에 최적의 기온입니다.",
+        "events": [
+            "신라문화제",
+            "첨성대 핑크뮬리 및 억새 군락"
+        ],
+        "reason": "10월 중순의 경주는 첨성대 주변을 물들이는 핑크뮬리와 대릉원, 불국사의 가을 운치가 절정을 이루는 시기입니다. 맑고 선선한 가을 날씨 속에서 황리단길과 동궁과 월지의 아름다운 야경을 산책하며 즐기기에 완벽합니다. 역사적 유적지와 화려한 가을 풍경을 동시에 만끽할 수 있어 이 시기 최고의 여행지로 추천합니다."
+    },
+    "restaurants": [],
+    "errors": [
+        "Kakao API 통신 오류: 403 Client Error: Forbidden for url: https://dapi.kakao.com/v2/local/search/keyword.json?query=%EA%B2%BD%EC%A3%BC+%EB%A7%9B%EC%A7%91&size=5"
+    ]
+}

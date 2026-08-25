@@ -1,0 +1,16 @@
+{
+    "date": "2027-04-28",
+    "llm_recommendation": {
+        "recommended_city": "태안",
+        "weather": "낮 기온이 18~20도 안팎으로 완연한 봄날씨를 보이며, 야외 활동을 즐기기에 매우 선선하고 쾌적합니다.",
+        "events": [
+            "태안 세계튤립꽃축제",
+            "안면도 자연휴양림 봄 꽃길 탐방"
+        ],
+        "reason": "4월 말은 태안 코리아플라워파크에서 열리는 세계튤립꽃축제가 최고조에 달하는 시기입니다. 수백만 송이의 알록달록한 튤립과 서해안의 조화로운 풍경을 감상하기에 최고의 조건입니다. 쾌적한 날씨 속에서 해변 드라이브와 함께 싱싱한 제철 해산물까지 즐길 수 있어 봄철 여행지로 가장 추천합니다."
+    },
+    "restaurants": [],
+    "errors": [
+        "Kakao API 통신 오류: 403 Client Error: Forbidden for url: https://dapi.kakao.com/v2/local/search/keyword.json?query=%ED%83%9C%EC%95%88+%EB%A7%9B%EC%A7%91&size=5"
+    ]
+}
